@@ -1,0 +1,7 @@
+{
+  "name": "aoc2026",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
